@@ -1,0 +1,13 @@
+circuit_index,system,experiment,variant,step,time,trotter_steps,dt,measurement,source,tvd,hellinger_fidelity
+0,well,trajectory,split,0,0.0,0,0.5,position,ideal,1.6394476413546297e-16,1.0
+1,well,trajectory,split,0,0.0,0,0.5,kinetic,ideal,3.469446951953614e-16,1.0
+2,well,trajectory,split,0,0.0,0,0.5,survival,ideal,7.991250178976258e-32,1.0
+3,well,trajectory,split,1,0.5,1,0.5,position,ideal,1.277732260274167e-16,1.0
+4,well,trajectory,split,1,0.5,1,0.5,kinetic,ideal,3.226585665316861e-16,1.0
+5,well,trajectory,split,1,0.5,1,0.5,survival,ideal,1.7523417612796965e-16,1.0
+6,well,trajectory,split,2,1.0,2,0.5,position,ideal,1.8583225236401546e-16,1.0
+7,well,trajectory,split,2,1.0,2,0.5,kinetic,ideal,2.393918396847994e-16,0.9999999999999998
+8,well,trajectory,split,2,1.0,2,0.5,survival,ideal,2.3158558404290375e-16,0.9999999999999998
+9,well,trajectory,split,3,1.5,3,0.5,position,ideal,2.723515857283587e-16,1.0
+10,well,trajectory,split,3,1.5,3,0.5,kinetic,ideal,1.9081958235744878e-16,0.9999999999999998
+11,well,trajectory,split,3,1.5,3,0.5,survival,ideal,2.38524477946811e-16,0.9999999999999996

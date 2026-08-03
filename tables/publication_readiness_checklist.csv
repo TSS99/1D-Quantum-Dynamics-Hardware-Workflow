@@ -1,0 +1,7 @@
+check,passed
+ideal_simulator_baseline,True
+fixed_time_trotter_convergence,True
+infinite_well_depth_control,True
+quantitative_accuracy_metrics,True
+correlated_readout_mitigation_ready,True
+hardware_results_available,True

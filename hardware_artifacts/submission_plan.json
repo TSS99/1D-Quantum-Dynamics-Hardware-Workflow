@@ -1,0 +1,21 @@
+{
+  "backend": "ibm_marrakesh",
+  "shots": 4096,
+  "circuits": 68,
+  "calibration_circuits": 8,
+  "seed_transpiler": 7,
+  "optimization_level": 3,
+  "job_tags": [
+    "1d-quantum-dynamics",
+    "qft-split-operator",
+    "harmonic-oscillator",
+    "infinite-well",
+    "correlated-readout-mitigation",
+    "publication-workflow",
+    "run-20260803-hardware-v1"
+  ],
+  "submitted": true,
+  "job_ids": [
+    "d9o3m1ksfqic73arm4lg"
+  ]
+}

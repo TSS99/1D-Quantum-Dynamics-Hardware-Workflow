@@ -1,0 +1,13 @@
+circuit_index,system,experiment,variant,step,time,trotter_steps,dt,measurement,source,tvd,hellinger_fidelity
+0,harmonic,trajectory,split,0,0.0,0,0.15,position,ideal,1.975010047151703e-16,1.0
+1,harmonic,trajectory,split,0,0.0,0,0.15,kinetic,ideal,1.154607551061282e-16,0.9999999999999998
+2,harmonic,trajectory,split,0,0.0,0,0.15,survival,ideal,1.1959932339080253e-31,1.0
+3,harmonic,trajectory,split,1,0.15,1,0.15,position,ideal,0.000302001000712568,0.9999998265349355
+4,harmonic,trajectory,split,1,0.15,1,0.15,kinetic,ideal,0.00018988584221883568,0.9999999359170245
+5,harmonic,trajectory,split,1,0.15,1,0.15,survival,ideal,5.46224805267544e-05,0.9999998887627279
+6,harmonic,trajectory,split,2,0.3,2,0.15,position,ideal,0.0007087940369659661,0.9999992233501056
+7,harmonic,trajectory,split,2,0.3,2,0.15,kinetic,ideal,0.0003918140531150999,0.9999996784900717
+8,harmonic,trajectory,split,2,0.3,2,0.15,survival,ideal,0.00020565872541775852,0.9999995420260224
+9,harmonic,trajectory,split,3,0.44999999999999996,3,0.15,position,ideal,0.0011060699565388972,0.9999980530727899
+10,harmonic,trajectory,split,3,0.44999999999999996,3,0.15,kinetic,ideal,0.0005785566477868036,0.9999991142204144
+11,harmonic,trajectory,split,3,0.44999999999999996,3,0.15,survival,ideal,0.000391327256405908,0.9999990800334508
